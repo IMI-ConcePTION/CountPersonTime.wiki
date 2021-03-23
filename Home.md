@@ -55,7 +55,11 @@ Note that
 ##	Structure of output
 - If aggregate is FALSE:
   - person identifier (same name as in the input)
-  - timeframe; if timeframe was ‘yearly’ this, this contains the list of calendar years from start_study_time to end_study_time; if timeframe was ‘monthly’ this, this contains the list of calendar months from start_study_time to end_study_time; if timeframe was ‘weekly’ this, this contains the list of calendar weeks from start_study_time to end_study_time; if timeframe was ‘daily’ this, this contains the list of days from start_study_time to end_study_time
+  - timeframe: 
+    - if timeframe was ‘yearly’ this, this contains the list of calendar years from start_study_time to end_study_time; 
+    - if timeframe was ‘monthly’ this, this contains the list of calendar months from start_study_time to end_study_time; 
+    - if timeframe was ‘weekly’ this, this contains the list of calendar weeks from start_study_time to end_study_time; 
+    - if timeframe was ‘daily’ this, this contains the list of days from start_study_time to end_study_time
   - strata (if specified): contains the values of the strata observed by the person in the timeframes
   - ageband (if specified): contains the values of the agebands observed by the person in the timeframes
   - persontime: contains the overall person time of the person in that timeframe in those strata/agebands; unit of persontime is always days
