@@ -68,3 +68,11 @@ Note that
 
 - If aggregate is TRUE:
   - The same as before, but persontime variables are aggregated per timeframe and, if specified, per ageband and/or strata
+
+** Example
+
+person_id | start	| end	     | dob	  | gender
+----------|-------------|------------|------------|
+P001	  | 1999-03-25	| 2018-09-03 | 1999-03-25 | F
+P002	  | 2015-11-12		     | 1980-12-03 | F
+
