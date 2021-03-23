@@ -14,14 +14,14 @@ Note that
 
 - Structure of input data: 
   - a “time” dataset with
-   - a person identifier
-   - start and end date of validity of the information of each record
-   - birth date of the person(optional); if multiple record for the same person are available, this date should be the same
-   - a list of (possibly time-dependent) variables (optional)
+    - a person identifier
+    - start and end date of validity of the information of each record
+    - birth date of the person(optional); if multiple record for the same person are available, this date should be the same
+    - a list of (possibly time-dependent) variables (optional)
   - an “events” dataset with
-   - the person identifier
-   - a variable date
-   - a variable containing name of the event
+    - the person identifier
+    - a variable date
+    - a variable containing name of the event
 
 •	Main parameters
 o	Dataset_events (str): name of the dataset containing events: it must be a file in memory
