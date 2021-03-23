@@ -24,8 +24,8 @@ Note that
     - a variable containing name of the event
 
 - Main parameters
-  - Dataset_events (str): name of the dataset containing events: it must be a file in memory
-  - Dataset (str): name of the dataset containing times: it must be a file in memory
+  - *Dataset_events (str)*: name of the data.table dataset containing events: it must be in memory
+  - *Dataset (str)*: name of the data.table dataset containing times: it must be in memory
   - Person_id (str): name of the variable containing the identifier of the person in both datasets
   - Start_study_time (str): date when the study starts, indicated as a string in format YYYYMMDD; if increment is ‘yearly’ this must be a January 1st, if  increment is ‘monthly’ this must be a 1st of the month,  if increment is ‘week’ and this is not a Monday, then the first week is lasting less than 7 days and the corresponding value in the output is marked with an asterisk
   - End_study_time (str): date when the study ends, indicated as a string in format YYYYMMDD; if increment is ‘year’ this must be a December 31st, if  increment is ‘month’ this must be a end of the month,  if increment is ‘week’ and this is not a Sunday, then the last week is lasting less than 7 days and the corresponding value in the output is marked with an asterisk 
@@ -47,7 +47,7 @@ Note that
 - Check all the assumptions are correct, otherwise throw an error
 - Associate to each person their ageband in all the observations, if there are multiple agebands create as many records as are the agebands, with start and end dates of each record corresponding to the birthdays
 - Split person time in time frames
-- Merge the dataset_events with the dataset, by imposing that person_id coincide and that that date_event is in the persontime 
+- Merge the dataset_events with the dataset, by imposing that person_id coincide, and that date_event is in the persontime 
 - For each event generate a binary variable which is 1 in the record where the outcome occurs
 - Create length of person time observed in general and for each outcome
 - If requested, aggregate
