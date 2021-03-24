@@ -103,7 +103,7 @@ output <- CreatePersonTime(Dataset=”dataset”,
                            )
 ```
 
-- Output (note that P001 has two records for 2017 since she turns 18 on 15 March 2017 and therefore changes age band)
+- Output (note that P001 has two records for 2017 since she turns 18 on 25 March 2017 and therefore changes age band)
 
 | person_id | timeframe | gender | ageband | persontime | persontime_outcome1 | outcome1 |
 |-----------|-----------|--------|---------|------------|---------------------|----------|
