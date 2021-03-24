@@ -82,6 +82,7 @@ Note that
 - Input: **dataset_events**
 
 | person_id| name_event | date_event|
+| ---------|------------|-----------|
 | P002     |outcome1    | 2017-06-26|
 
 ```
