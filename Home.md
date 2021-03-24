@@ -7,8 +7,8 @@ CreatePersonTime is meant to be used in studies where incidence rates of one or 
 ## Purpose
 CreatePersonTime takes as input a dataset where disjoint observation windows per person are recorded with time-dependent variables. At the time when this function is called, all the persons meeting exclusion criteria (eg persons having had the event during look-back period) must have been already discarded, but the person time of persons in the study can be included interely. The function splits the person time of each person, discards person time that is outside of the study period, and labels the remaining period with calendar years (or months or days) according to (possibly time-dependent) categorical variables; moreover, it computes person time per each of the events of interest, by applying censoring after the first occurrence of the event, and indicates whether an event is observed.
 Note that
--	Events occurred before the start of the study, or before the person enters the study, will indicate that that person should not contribute to person time at risk for that event, but they will not be counted as ‘events’
--	In particular if an event is after the start of the study but before the person enters the study, this event will not be counted as an observed event (because it happens before before the person enters the study) but it will be used to set to 0 the time that this subject contributes to the persp-time at risk for that event
+-	Events occurred _before_ the start of the study, or _before the person enters the study_, will indicate that that person should not contribute to person time at risk for that event, but they will not be counted as ‘events’
+-	In particular if an event is _after_ the start of the study but _before_ the person enters the study, this event will not be counted as an observed event (because it happens before before the person enters the study) but it will be used to set to 0 the time that this subject contributes to the persp-time at risk for that event
 
 ## Input
 
