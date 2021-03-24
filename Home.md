@@ -102,3 +102,18 @@ output <- CreatePersonTime(Dataset=”dataset”,
                            Aggregate=FALSE
                            )
 ```
+
+- Output (note that P001 has two records for 2017 since she turns 18 on 15 March 2017 and therefore changes age band)
+
+| person_id | timeframe | gender | ageband | persontime | persontime_outcome1 | outcome1 |
+|-----------|-----------|--------|---------|------------|---------------------|----------|
+| P001 | 2015 | F | 0-17 | 365 | 365 | 0 |
+| P001 | 2016 | F | 0-17 | 366 | 366 | 0 |
+| P001 | 2017 | F | 0-17 | 84 | 84 | 0 |
+| P001 | 2017 | F | 18-44 | 281 | 281 | 0 |
+| P001 | 2018 | F | 18-44 | 246 | 246 | 0 |
+| P002 | 2015 | F | 18-44 | 49 | 49 | 0 |
+| P002 | 2016 | F | 18-44 | 366 | 366 | 0 |
+| P002 | 2017 | F | 18-44 | 365 | 177 | 1 |
+| P002 | 2018 | F | 18-44 | 365 | 0 | 0 |
+|P002 | 2019 | F | 18-44 | 365 | 0 | 0 |
