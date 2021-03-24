@@ -71,7 +71,7 @@ Note that
 
 ## Example
 
-- Input **dataset**
+- Input: **dataset**
 
 | person_id | start       | end        | dob        | gender|
 | ----------|-------------|------------|------------|-------|
@@ -86,24 +86,24 @@ Note that
 | P002     |outcome1    | 2017-06-26|
 
 ```
-output <- CreatePersonTime(Dataset=”dataset”,
-                           Dataset_events=”dataset_events”,
-                           Person_id=”person_id”, 
-                           Start_date=”start”, 
-                           End_date=”end”, 
-                           Start_study_time=”2015-01-01”,
-                           End_study_time=”2019-12-31”,
-                           Name_event=”name_event”,
-                           Date_event=”date_event”,
-                           Strata=c(“gender”),
-                           Increment=”year”,
-                           Birth_date=”dob”,
-                           Agebands=c(0,18,45,65),
-                           Aggregate=FALSE
-                           )
+output_dataset <- CreatePersonTime(Dataset=”dataset”,
+                                   Dataset_events=”dataset_events”,
+                                   Person_id=”person_id”, 
+                                   Start_date=”start”, 
+                                   End_date=”end”, 
+                                   Start_study_time=”2015-01-01”,
+                                   End_study_time=”2019-12-31”,
+                                   Name_event=”name_event”,
+                                   Date_event=”date_event”,
+                                   Strata=c(“gender”),
+                                   Increment=”year”,
+                                   Birth_date=”dob”,
+                                   Agebands=c(0,18,45,65),
+                                   Aggregate=FALSE
+                                   )
 ```
 
-- Output (note that P001 has two records for 2017 since she turns 18 on 25 March 2017 and therefore changes age band)
+- Output **output_dataset** (note that P001 has two records for 2017 since she turns 18 on 25 March 2017 and therefore changes age band)
 
 | person_id | timeframe | gender | ageband | persontime | persontime_outcome1 | outcome1 |
 |-----------|-----------|--------|---------|------------|---------------------|----------|
