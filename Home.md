@@ -71,8 +71,33 @@ Note that
 
 ## Example
 
+- Input **dataset**
+
 | person_id | start       | end        | dob        | gender|
 | ----------|-------------|------------|------------|-------|
 | P001      | 1999-03-25  | 2018-09-03 | 1999-03-25 | F     |
 | P002      | 2015-11-12  |            | 1980-12-03 | F     |
 
+
+- Input: **dataset_events**
+
+| person_id| name_event | date_event|
+| P002     |outcome1    | 2017-06-26|
+
+```
+output <- CreatePersonTime(Dataset=”dataset”,
+                           Dataset_events=”dataset_events”,
+                           Person_id=”person_id”, 
+                           Start_date=”start”, 
+                           End_date=”end”, 
+                           Start_study_time=”2015-01-01”,
+                           End_study_time=”2019-12-31”,
+                           Name_event=”name_event”,
+                           Date_event=”date_event”,
+                           Strata=c(“gender”),
+                           Increment=”year”,
+                           Birth_date=”dob”,
+                           Agebands=c(0,18,45,65),
+                           Aggregate=FALSE
+                           )
+```
