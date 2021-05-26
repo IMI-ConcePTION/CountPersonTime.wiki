@@ -22,6 +22,7 @@ Note that
     - the person identifier
     - a variable date
     - a variable containing name of the event
+<i>Note that in the “time” dataset, the time intervals cannot overlap; whenever a time-dependent variable changes value, this needs ti be recorded in a separate record</i>
 
 - Main parameters
   - **Dataset_events (str)**: name of the data.table dataset containing events: it must be in memory
