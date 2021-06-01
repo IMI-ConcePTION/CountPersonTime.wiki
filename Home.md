@@ -118,3 +118,6 @@ output_dataset <- CreatePersonTime(Dataset=”dataset”,
 | P002 | 2017 | F | 18-44 | 365 | 177 | 1 |
 | P002 | 2018 | F | 18-44 | 365 | 0 | 0 |
 |P002 | 2019 | F | 18-44 | 365 | 0 | 0 |
+
+
+See other examples in the code tab at [this link](https://github.com/IMI-ConcePTION/CountPersonTime/tree/main/examples/). To execute the examples, run the to_run.R script in each subfolder
