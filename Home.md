@@ -37,7 +37,9 @@ Note that
   - **Strata (list of strings)**: (optional) list of variable names, each associated to a categorical variable; 
   - **Name_event (string)**: name of the variable of dataset_events containing  the label of the events to be observed
   - **Date_event (string)**: name of the variable of dataset_events containing  the date of the events to be observed
-  - **Age_bands (list of integers)**: (optional, but required if birth_date is specified) list of integers representing the left limit of age bands: eg c(0,20,40,80) means 0-19, 20-29,40-79,80+(the last is missing if include_remaning_ages=FALSE)
+  - **Age_bands (list of integers)**: (optional, but required if birth_date is specified) list of integers representing the left limit of age bands:
+    - eg c(0,20,40,80) means 0-19, 20-39, 40-79, 80+(the last is missing if include_remaning_ages=FALSE)
+    - eg c(0, 0, 1, 2, 3) means 0-0, 1-1, 2-2, 3-3, 4+(the last is missing if include_remaning_ages=FALSE)
   - **Unit_of_age (list of strings ’days’, ‘months’ ,’years’)**: (optional) list of as many strings as the agebands list. It specifies whether the corresponding ageband is expressed in days, months, or years. If this parameter is not specified, ‘years’ is assumed for all agebands
   - **Increment (year/month/week/day)**: across which timeframe rates need to be computed from start_study_time to end_study_time
   - **include_remaning_ages (bool)**: (optional) default TRUE: if TRUE, an additional ageband is created, containing all ages after the last one 
